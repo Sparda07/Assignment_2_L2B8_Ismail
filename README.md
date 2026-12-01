@@ -6,7 +6,7 @@ Built with Node.js, Express 5, TypeScript, PostgreSQL (`pg` driver, raw SQL), bc
 
 ## Links
 
-- Live API: `<add live url here>`
+- Live API: https://assignment-2-l2b8-ismailvercelapp.vercel.app
 - Interview video: `<add video link here>`
 
 ## Setup
