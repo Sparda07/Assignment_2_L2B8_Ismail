@@ -4,8 +4,8 @@
   "description": "Event and ticket booking backend",
   "main": "dist/server.js",
   "scripts": {
-    "dev": "tsx watch src/server.ts",
-    "build": "tsc",
+    "dev": "tsx watch ./src/server.ts",
+    "build": "tsup",
     "start": "node dist/server.js"
   },
   "keywords": [],
@@ -16,7 +16,8 @@
     "dotenv": "^18.0.10",
     "express": "^5.3.0",
     "jsonwebtoken": "^9.0.3",
-    "pg": "^8.23.1"
+    "pg": "^8.23.1",
+    "tsup": "^9.0.0"
   },
   "devDependencies": {
     "@types/bcrypt": "^6.0.0",
@@ -26,5 +27,6 @@
     "@types/pg": "^8.23.1",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
-  }
+  },
+  "type": "module"
 }
